@@ -16,3 +16,13 @@ h1 {
   color:#fff;
   font-size: 7vw;
 }
+
+/* 画面が縦長のときだけ使う指定 */
+@media (orientation: portrait) {
+  body {
+    background-color: #b3202a;
+    background-size: auto 70%;
+    background-position: 75% bottom;
+    background-repeat: no-repeat;
+  }
+}

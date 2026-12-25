@@ -3,7 +3,7 @@ body {
   font-size: 3rem;
   min-height: 100vh;
   /* ページの高さを画面いっぱいにする */
-  background-image: linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,.6)), url("./bg.jpg");
+  background-image: linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,.6)), url("./bg.jpeg");
   /* 画像の上に半透明の白い紙を１枚重ねる */
   background-size: cover;
   /* 画面いっぱいに広げる */

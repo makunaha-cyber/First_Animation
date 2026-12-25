@@ -1,6 +1,14 @@
 body {
   text-align: center;
   font-size: 3rem;
+  min-height: 100vh;
+  /* ページの高さを画面いっぱいにする */
+  background-image: linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,.6)), url("./bg.jpg");
+  /* 画像の上に半透明の白い紙を１枚重ねる */
+  background-size: cover;
+  /* 画面いっぱいに広げる */
+  background-position: 80% center;
+  /* 右寄りに見せる。スマホ縦長の画面で女の子が切れないように */
 }
 
 h1 {

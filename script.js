@@ -14,3 +14,7 @@ const options ={
 }
 
 heading.animate(keyframes,options);
+
+heading.addEventListener('click', () => {
+  heading.animate(keyframes, options);
+});

@@ -8,7 +8,7 @@ const keyframes = {
 };
 
 const options ={
-  duration: 8000,
+  duration: 3000,
   // アニメーションの再生時間　単位はミリ秒（1000で1秒）
   easing:'ease',
 }

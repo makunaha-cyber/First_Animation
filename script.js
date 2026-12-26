@@ -11,6 +11,8 @@ const options ={
   duration: 3000,
   // アニメーションの再生時間　単位はミリ秒（1000で1秒）
   easing:'ease',
+  iterations: Infinity,    // 繰り返す回数。Infinity は「無限」
+  direction: 'alternate',  // 行き → 帰り → 行き… と往復する
 }
 
 heading.animate(keyframes,options);

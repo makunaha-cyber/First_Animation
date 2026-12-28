@@ -2,7 +2,7 @@
   "name": "初アニメーション",
   "short_name": "初アニメ",
   "background_color": "#ffffff",
-  "theme_color": "#6b2338",
+  "theme_color": "#b3202a",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
